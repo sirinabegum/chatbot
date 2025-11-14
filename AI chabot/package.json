@@ -1,0 +1,13 @@
+{
+  "name": "ai-logistics-data",
+  "version": "1.0.0",
+  "description": "Synthetic logistics dataset generator with SQLite output",
+  "type": "module",
+  "scripts": {
+    "build:db": "node generate_logistics_data.mjs"
+  },
+  "dependencies": {
+    "sql.js": "^1.11.0"
+  }
+}
+
